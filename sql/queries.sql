@@ -195,7 +195,7 @@ SHOW INDEX FROM storm_events;
 SELECT event_type_id
 FROM event_types
 WHERE event_type_name = 'Thunderstorm Wind'; 
---Its event_type_id is 1 in this database.
+-- Its event_type_id is 1 in this database.
 
 -- Covering: Can be covered by idx_events_type_date
 EXPLAIN ANALYZE
