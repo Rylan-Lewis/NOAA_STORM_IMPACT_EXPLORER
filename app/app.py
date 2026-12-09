@@ -44,11 +44,11 @@ def load_queries():
     )
 
     headings = list(re.finditer(
-        r"(?mi)^\s*#\s*(?:Query\s*)?([1-7])\s*[:.]",
+        r"(?mi)^\s*(?:#|--)\s*(?:Query\s*)?([1-7])\s*[:.]",
         content,
     ))
     covering_heading = re.search(
-        r"(?mi)^\s*#\s*Covering\s+vs", content
+        r"(?mi)^\s*(?:#|--)\s*Covering\s+vs", content
     )
 
     if (
