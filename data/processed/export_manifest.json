@@ -1,0 +1,106 @@
+{
+  "source": "Cleaned normalized MySQL tables",
+  "encoding": "UTF-8",
+  "null_representation": "\\N",
+  "tables": {
+    "episodes": {
+      "file": "episodes.csv",
+      "rows": 59659,
+      "columns": [
+        "episode_id",
+        "source_year",
+        "source_file"
+      ]
+    },
+    "states": {
+      "file": "states.csv",
+      "rows": 69,
+      "columns": [
+        "state_id",
+        "state_code",
+        "state_name"
+      ]
+    },
+    "event_types": {
+      "file": "event_types.csv",
+      "rows": 54,
+      "columns": [
+        "event_type_id",
+        "event_type_name"
+      ]
+    },
+    "event_sources": {
+      "file": "event_sources.csv",
+      "rows": 43,
+      "columns": [
+        "source_id",
+        "source_name"
+      ]
+    },
+    "jurisdictions": {
+      "file": "jurisdictions.csv",
+      "rows": 7783,
+      "columns": [
+        "jurisdiction_id",
+        "state_id",
+        "jurisdiction_type",
+        "jurisdiction_code",
+        "jurisdiction_name"
+      ]
+    },
+    "storm_events": {
+      "file": "storm_events.csv",
+      "rows": 411457,
+      "columns": [
+        "event_id",
+        "episode_id",
+        "event_type_id",
+        "jurisdiction_id",
+        "source_id",
+        "begin_datetime",
+        "end_datetime",
+        "magnitude",
+        "magnitude_type",
+        "injuries_direct",
+        "injuries_indirect",
+        "deaths_direct",
+        "deaths_indirect",
+        "property_damage_usd",
+        "crop_damage_usd",
+        "source_year"
+      ]
+    },
+    "event_locations": {
+      "file": "event_locations.csv",
+      "rows": 295952,
+      "columns": [
+        "event_id",
+        "location_index",
+        "location_text",
+        "latitude",
+        "longitude"
+      ]
+    },
+    "fatality_types": {
+      "file": "fatality_types.csv",
+      "rows": 2,
+      "columns": [
+        "fatality_type_id",
+        "fatality_type_name"
+      ]
+    },
+    "fatalities": {
+      "file": "fatalities.csv",
+      "rows": 6934,
+      "columns": [
+        "fatality_id",
+        "event_id",
+        "fatality_type_id",
+        "fatality_date",
+        "age",
+        "sex",
+        "location"
+      ]
+    }
+  }
+}
